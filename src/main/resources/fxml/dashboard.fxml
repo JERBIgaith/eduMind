@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<ScrollPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.edumind_ai.ui.DashboardController"
+            fitToWidth="true" styleClass="transparent-scroll">
+
+    <VBox styleClass="panel" spacing="20">
+        <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+        <!-- Title -->
+        <Label text="📊 Tableau de Bord" styleClass="panel-title"/>
+
+        <!-- Stats Cards Row -->
+        <HBox fx:id="statsRow" spacing="16"/>
+
+        <!-- Charts Row -->
+        <HBox fx:id="chartsRow" spacing="16"/>
+
+        <!-- Risk Matrix Section -->
+        <VBox fx:id="riskSection" styleClass="section-box" spacing="8">
+            <Label text="🚦 Matrice de Risque par Matière" styleClass="section-title"/>
+            <GridPane fx:id="riskGrid" hgap="8" vgap="8">
+                <padding><Insets top="8"/></padding>
+            </GridPane>
+        </VBox>
+
+    </VBox>
+</ScrollPane>

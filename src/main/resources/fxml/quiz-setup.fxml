@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.edumind_ai.ui.QuizController"
+      styleClass="panel" spacing="16">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+    <Label text="❓ Quiz QCM" styleClass="panel-title"/>
+
+    <!-- Setup card -->
+    <VBox styleClass="setup-view" spacing="14" maxWidth="600">
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Cours :" minWidth="110"/>
+            <ComboBox fx:id="courseCombo" promptText="Sélectionner un cours..."
+                      maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Difficulté :" minWidth="110"/>
+            <ComboBox fx:id="difficultyCombo" maxWidth="Infinity" HBox.hgrow="ALWAYS"/>
+        </HBox>
+
+        <HBox spacing="10" alignment="CENTER_LEFT">
+            <Label text="Nb questions :" minWidth="110"/>
+            <Spinner fx:id="numQuestionsSpinner" min="5" max="20" initialValue="10"
+                     amountToStepBy="5" editable="true"/>
+        </HBox>
+
+        <Button text="▶ Démarrer le Quiz" styleClass="btn-ai" onAction="#startQuiz"/>
+        <Label fx:id="statusLabel" styleClass="status-label"/>
+    </VBox>
+
+    <!-- Dynamic quiz content injected here by controller -->
+    <VBox fx:id="quizContent" spacing="16" VBox.vgrow="ALWAYS"/>
+
+</VBox>

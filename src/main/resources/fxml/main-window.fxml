@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.edumind_ai.ui.MainWindowController"
+            styleClass="main-root">
+
+    <!-- ── Top Bar ── -->
+    <top>
+        <VBox>
+            <HBox styleClass="top-bar" alignment="CENTER_LEFT" spacing="12">
+                <padding><Insets top="10" right="20" bottom="10" left="20"/></padding>
+
+                <!-- Search bar -->
+                <TextField fx:id="searchField" promptText="🔍  Rechercher cours, notes..."
+                           styleClass="search-field" prefWidth="320"
+                           onKeyReleased="#onSearch"/>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <!-- Dark mode toggle -->
+                <Button fx:id="themeBtn" text="🌙" styleClass="btn-icon"
+                        onAction="#toggleTheme" style="-fx-font-size:18px; -fx-background-color:transparent; -fx-cursor:hand;"/>
+
+                <!-- Notification bell -->
+                <Button fx:id="notifBtn" text="🔔" styleClass="btn-icon"
+                        onAction="#showNotifications" style="-fx-font-size:18px; -fx-background-color:transparent; -fx-cursor:hand;"/>
+
+                <Label fx:id="studentLabel" styleClass="top-bar-label" text="👤 Étudiant"/>
+
+                <!-- Logout -->
+                <Button text="⬅" styleClass="btn-secondary" onAction="#logout"
+                        style="-fx-padding:4 10 4 10; -fx-font-size:12px;"/>
+            </HBox>
+
+            <!-- Search results dropdown -->
+            <VBox fx:id="searchDropdown" styleClass="search-dropdown"
+                  visible="false" managed="false"
+                  style="-fx-background-color:white; -fx-border-color:#e2e8f0; -fx-border-width:0 0 1 0; -fx-padding:8;">
+                <ListView fx:id="searchResultsList" prefHeight="200" styleClass="search-results-list"/>
+            </VBox>
+        </VBox>
+    </top>
+
+    <!-- ── Left Sidebar ── -->
+    <left>
+        <VBox styleClass="sidebar" prefWidth="200" spacing="4">
+            <padding><Insets top="20" right="10" bottom="20" left="10"/></padding>
+
+            <Label text="🎓 EduMind AI" styleClass="sidebar-brand">
+                <padding><Insets bottom="20" left="8"/></padding>
+            </Label>
+
+            <Button fx:id="btnDashboard" text="📊  Dashboard"
+                    styleClass="nav-btn,nav-btn-active"
+                    maxWidth="Infinity" onAction="#showDashboard"/>
+
+            <Button fx:id="btnCourses" text="📚  Cours"
+                    styleClass="nav-btn"
+                    maxWidth="Infinity" onAction="#showCourses"/>
+
+            <Button fx:id="btnQuiz" text="❓  Quiz"
+                    styleClass="nav-btn"
+                    maxWidth="Infinity" onAction="#showQuiz"/>
+
+            <Button fx:id="btnExam" text="📝  Examen"
+                    styleClass="nav-btn"
+                    maxWidth="Infinity" onAction="#showExam"/>
+
+            <Button fx:id="btnNotes" text="🗒️  Notes"
+                    styleClass="nav-btn"
+                    maxWidth="Infinity" onAction="#showNotes"/>
+
+            <Button fx:id="btnPlanning" text="📅  Planning"
+                    styleClass="nav-btn"
+                    maxWidth="Infinity" onAction="#showPlanning"/>
+
+            <!-- Progress section at bottom -->
+            <Region VBox.vgrow="ALWAYS"/>
+            <VBox fx:id="progressSection" spacing="6" style="-fx-padding:8;">
+                <Label text="📈 Progression" style="-fx-text-fill:#8892a4; -fx-font-size:11px; -fx-font-weight:bold;"/>
+                <Label fx:id="progressLabel" style="-fx-text-fill:#8892a4; -fx-font-size:11px;" text=""/>
+            </VBox>
+        </VBox>
+    </left>
+
+    <!-- ── Content Area ── -->
+    <center>
+        <StackPane fx:id="contentArea" styleClass="content-area"/>
+    </center>
+
+</BorderPane>

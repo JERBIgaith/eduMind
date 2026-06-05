@@ -1,0 +1,149 @@
+/* ═══════════════════════════════════════════════════════════════
+   EduMind AI — Dark Mode Override
+   ═══════════════════════════════════════════════════════════════ */
+
+.main-root, .content-area, .panel {
+    -fx-background-color: #0f1117;
+}
+
+.label {
+    -fx-text-fill: #e2e8f0;
+}
+
+.panel-title   { -fx-text-fill: #f7fafc; }
+.section-title { -fx-text-fill: #e2e8f0; }
+.stat-label    { -fx-text-fill: #a0aec0; }
+.stat-value    { -fx-text-fill: #f7fafc; }
+.empty-label   { -fx-text-fill: #4a5568; }
+
+/* Top bar */
+.top-bar {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.top-bar-label { -fx-text-fill: #e2e8f0; }
+
+/* Cards */
+.stat-card { -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.4), 12, 0, 0, 4); }
+.card-blue   { -fx-background-color: #1a2744; }
+.card-green  { -fx-background-color: #1a3030; }
+.card-orange { -fx-background-color: #2d2010; }
+.card-purple { -fx-background-color: #2d1a44; }
+
+/* Section boxes */
+.section-box {
+    -fx-background-color: #1a1f2e;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+.chart-card {
+    -fx-background-color: #1a1f2e;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+/* Text fields */
+.text-field, .text-area {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+    -fx-text-fill: #e2e8f0;
+    -fx-prompt-text-fill: #4a5568;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #5b5ef4;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.combo-box .list-cell { -fx-text-fill: #e2e8f0; -fx-background-color: #1a1f2e; }
+.combo-box-popup .list-view { -fx-background-color: #1a1f2e; }
+.combo-box-popup .list-cell { -fx-text-fill: #e2e8f0; -fx-background-color: #1a1f2e; }
+.combo-box-popup .list-cell:hover { -fx-background-color: #2d3448; }
+
+/* Course list */
+.course-list {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.course-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-text-fill: #e2e8f0;
+}
+.course-list .list-cell:hover { -fx-background-color: #2d3448; }
+.course-list .list-cell:selected {
+    -fx-background-color: #1e2a4a;
+    -fx-text-fill: #90cdf4;
+}
+
+/* Setup view */
+.setup-view {
+    -fx-background-color: #1a1f2e;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 3);
+}
+
+/* Quiz options */
+.quiz-option {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+    -fx-text-fill: #e2e8f0;
+}
+.quiz-option:hover { -fx-background-color: #1e2a4a; -fx-border-color: #4a6fa5; }
+
+/* Question box */
+.question-box { -fx-background-color: #1a1f2e; }
+.exam-question { -fx-text-fill: #f7fafc; }
+.quiz-question { -fx-text-fill: #f7fafc; }
+
+/* Table */
+.table-header { -fx-text-fill: #a0aec0; -fx-border-color: #2d3448; }
+.table-cell   { -fx-text-fill: #e2e8f0; }
+
+/* Calendar */
+.calendar-cell {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.calendar-cell:hover { -fx-background-color: #2d3448; }
+.calendar-day { -fx-text-fill: #e2e8f0; }
+.calendar-header { -fx-background-color: #0f1117; -fx-text-fill: #a0aec0; }
+.month-label { -fx-text-fill: #f7fafc; }
+
+/* Upcoming */
+.upcoming-row { -fx-background-color: #1a1f2e; }
+.upcoming-course { -fx-text-fill: #f7fafc; }
+.upcoming-focus  { -fx-text-fill: #a0aec0; }
+.upcoming-duration { -fx-text-fill: #718096; }
+
+/* Summary */
+.summary-box { -fx-background-color: #1a1f2e; }
+.summary-text { -fx-text-fill: #cbd5e0; }
+.key-point    { -fx-text-fill: #e2e8f0; }
+.definition   { -fx-text-fill: #a0aec0; }
+.formula      { -fx-background-color: #1e2a4a; -fx-text-fill: #90cdf4; }
+
+/* AI hint */
+.ai-hint-area {
+    -fx-background-color: #1e1a2e;
+    -fx-border-color: #553c9a;
+    -fx-text-fill: #d6bcfa;
+}
+
+/* Scroll pane */
+.transparent-scroll { -fx-background-color: #0f1117; -fx-background: #0f1117; }
+.transparent-scroll > .viewport { -fx-background-color: #0f1117; }
+
+/* Search */
+.search-bar {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.search-result-item {
+    -fx-background-color: #1a1f2e;
+    -fx-border-color: #2d3448;
+}
+.search-result-item:hover { -fx-background-color: #2d3448; }
+.search-result-title    { -fx-text-fill: #e2e8f0; }
+.search-result-subtitle { -fx-text-fill: #718096; }

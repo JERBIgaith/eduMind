@@ -1,0 +1,577 @@
+/* ═══════════════════════════════════════════════════════════════
+   EduMind AI — Stylesheet
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Base ────────────────────────────────────────────────────── */
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+}
+
+.main-root {
+    -fx-background-color: #f7f8fc;
+}
+
+.content-area {
+    -fx-background-color: #f7f8fc;
+}
+
+/* ── Sidebar ─────────────────────────────────────────────────── */
+.sidebar {
+    -fx-background-color: #1a1f2e;
+}
+
+.sidebar-brand {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #ffffff;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #8892a4;
+    -fx-font-size: 13px;
+    -fx-padding: 11 16 11 16;
+    -fx-cursor: hand;
+    -fx-background-radius: 8;
+    -fx-alignment: CENTER_LEFT;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #2d3448;
+    -fx-text-fill: #e2e8f0;
+}
+
+.nav-btn-active {
+    -fx-background-color: #5b5ef4 !important;
+    -fx-text-fill: #ffffff !important;
+    -fx-font-weight: bold;
+}
+
+/* ── Top Bar ─────────────────────────────────────────────────── */
+.top-bar {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.04), 4, 0, 0, 2);
+}
+
+.top-bar-label {
+    -fx-font-size: 13px;
+    -fx-text-fill: #4a5568;
+    -fx-font-weight: bold;
+}
+
+/* ── Panel ───────────────────────────────────────────────────── */
+.panel {
+    -fx-background-color: #f7f8fc;
+}
+
+.panel-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+}
+
+.section-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d3748;
+    -fx-padding: 6 0 4 0;
+}
+
+/* All plain labels default to dark */
+.label {
+    -fx-text-fill: #2d3748;
+}
+
+.section-box {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-padding: 16;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 10, 0, 0, 3);
+}
+
+/* ── Stat Cards ──────────────────────────────────────────────── */
+.stat-card {
+    -fx-background-radius: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 12, 0, 0, 4);
+}
+
+.card-blue   { -fx-background-color: #ebf4ff; }
+.card-green  { -fx-background-color: #e6fffa; }
+.card-orange { -fx-background-color: #fffaf0; }
+.card-purple { -fx-background-color: #faf5ff; }
+
+.stat-icon  { -fx-font-size: 26px; }
+
+.stat-value {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+}
+
+.stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #718096;
+}
+
+/* ── Chart Card ──────────────────────────────────────────────── */
+.chart-card {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-padding: 8;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 10, 0, 0, 3);
+}
+
+/* ── Risk Matrix ─────────────────────────────────────────────── */
+.risk-matrix {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+}
+
+.table-header {
+    -fx-font-weight: bold;
+    -fx-text-fill: #4a5568;
+    -fx-font-size: 12px;
+    -fx-padding: 6 16 6 6;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-cell {
+    -fx-text-fill: #2d3748;
+    -fx-font-size: 13px;
+    -fx-padding: 8 16 8 6;
+}
+
+.risk-badge {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 20;
+}
+
+.risk-green  { -fx-background-color: #c6f6d5; -fx-text-fill: #22543d; }
+.risk-orange { -fx-background-color: #feebc8; -fx-text-fill: #7b341e; }
+.risk-red    { -fx-background-color: #fed7d7; -fx-text-fill: #742a2a; }
+
+/* ── Buttons ─────────────────────────────────────────────────── */
+.btn-primary {
+    -fx-background-color: #5b5ef4;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(91,94,244,0.3), 8, 0, 0, 3);
+}
+
+.btn-primary:hover { -fx-background-color: #4a4de0; }
+
+.btn-secondary {
+    -fx-background-color: #edf2f7;
+    -fx-text-fill: #2d3748;
+    -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover { -fx-background-color: #e2e8f0; }
+
+.btn-ai {
+    -fx-background-color: #805ad5;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(128,90,213,0.3), 8, 0, 0, 3);
+}
+
+.btn-ai:hover { -fx-background-color: #6b46c1; }
+
+.btn-danger {
+    -fx-background-color: #fff5f5;
+    -fx-text-fill: #c53030;
+    -fx-font-weight: bold;
+    -fx-padding: 9 20 9 20;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+    -fx-border-color: #fed7d7;
+    -fx-border-radius: 8;
+}
+
+.btn-danger:hover { -fx-background-color: #fed7d7; }
+
+/* ── Status Labels ───────────────────────────────────────────── */
+.status-label { -fx-font-size: 12px; -fx-font-weight: bold; }
+.status-ok    { -fx-text-fill: #276749; }
+.status-warn  { -fx-text-fill: #975a16; }
+.status-error { -fx-text-fill: #c53030; }
+.status-info  { -fx-text-fill: #2b6cb0; }
+
+/* ── Text Fields ─────────────────────────────────────────────── */
+.text-field, .text-area {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 8 12 8 12;
+    -fx-font-size: 13px;
+}
+
+.text-field:focused, .text-area:focused {
+    -fx-border-color: #5b5ef4;
+    -fx-effect: dropshadow(gaussian, rgba(91,94,244,0.2), 6, 0, 0, 0);
+}
+
+/* ── Course List ─────────────────────────────────────────────── */
+.course-list {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+}
+
+.course-list .list-cell {
+    -fx-padding: 10 12 10 12;
+    -fx-font-size: 13px;
+    -fx-background-color: transparent;
+}
+
+.course-list .list-cell:hover {
+    -fx-background-color: #f7fafc;
+}
+
+.course-list .list-cell:selected {
+    -fx-background-color: #ebf4ff;
+    -fx-text-fill: #2b6cb0;
+    -fx-font-weight: bold;
+}
+
+.left-pane { -fx-background-color: transparent; }
+
+/* ── Summary Box ─────────────────────────────────────────────── */
+.summary-box {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 10, 0, 0, 3);
+}
+
+.summary-text {
+    -fx-font-size: 13px;
+    -fx-text-fill: #4a5568;
+    -fx-line-spacing: 4;
+}
+
+.key-point {
+    -fx-font-size: 13px;
+    -fx-text-fill: #2d3748;
+    -fx-padding: 3 0 3 10;
+}
+
+.definition {
+    -fx-font-size: 12px;
+    -fx-text-fill: #4a5568;
+    -fx-padding: 3 0 3 10;
+}
+
+.formula {
+    -fx-font-family: "Consolas", monospace;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2b6cb0;
+    -fx-background-color: #ebf8ff;
+    -fx-background-radius: 4;
+    -fx-padding: 4 8 4 8;
+}
+
+/* ── Setup View ──────────────────────────────────────────────── */
+.setup-view {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 14;
+    -fx-padding: 28;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.07), 10, 0, 0, 3);
+}
+
+/* ── Quiz ────────────────────────────────────────────────────── */
+.quiz-progress     { -fx-font-size: 13px; -fx-text-fill: #718096; }
+.quiz-progress-bar { -fx-accent: #5b5ef4; }
+
+.quiz-question {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+    -fx-padding: 10 0 10 0;
+}
+
+.quiz-option {
+    -fx-font-size: 14px;
+    -fx-text-fill: #2d3748;
+    -fx-padding: 10 14 10 14;
+    -fx-background-color: #f7fafc;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+
+.quiz-option:hover { -fx-background-color: #ebf4ff; -fx-border-color: #bee3f8; }
+
+.option-correct { -fx-background-color: #c6f6d5; -fx-border-color: #38a169; }
+.option-wrong   { -fx-background-color: #fed7d7; -fx-border-color: #e53e3e; }
+
+.quiz-feedback {
+    -fx-font-size: 13px;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 8;
+    -fx-font-weight: bold;
+}
+
+.feedback-correct { -fx-background-color: #c6f6d5; -fx-text-fill: #22543d; }
+.feedback-wrong   { -fx-background-color: #fed7d7; -fx-text-fill: #742a2a; }
+
+/* ── Result ──────────────────────────────────────────────────── */
+.result-score {
+    -fx-font-size: 42px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #5b5ef4;
+}
+
+.result-bar {
+    -fx-accent: #5b5ef4;
+    -fx-pref-height: 18;
+    -fx-background-radius: 9;
+}
+
+.result-message {
+    -fx-font-size: 15px;
+    -fx-text-fill: #4a5568;
+}
+
+/* ── Exam ────────────────────────────────────────────────────── */
+.timer-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #c53030;
+    -fx-background-color: #fff5f5;
+    -fx-padding: 6 16 6 16;
+    -fx-background-radius: 20;
+    -fx-border-color: #fed7d7;
+    -fx-border-radius: 20;
+}
+
+.exam-info { -fx-font-size: 13px; -fx-text-fill: #718096; }
+
+.exam-question {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+}
+
+.question-box {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
+}
+
+/* ── Notes ───────────────────────────────────────────────────── */
+.ai-hint-area {
+    -fx-background-color: #faf5ff;
+    -fx-border-color: #d6bcfa;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-font-size: 13px;
+    -fx-text-fill: #44337a;
+}
+
+/* ── Calendar ────────────────────────────────────────────────── */
+.month-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+    -fx-min-width: 180;
+    -fx-alignment: CENTER;
+}
+
+.calendar-grid { -fx-background-color: transparent; }
+
+.calendar-header {
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+    -fx-text-fill: #718096;
+    -fx-background-color: #edf2f7;
+    -fx-background-radius: 6;
+    -fx-padding: 6 0 6 0;
+    -fx-min-width: 90;
+    -fx-alignment: CENTER;
+}
+
+.calendar-cell {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 10;
+    -fx-cursor: hand;
+}
+
+.calendar-cell:hover { -fx-background-color: #f7fafc; -fx-border-color: #bee3f8; }
+
+.calendar-today {
+    -fx-border-color: #5b5ef4;
+    -fx-border-width: 2;
+}
+
+.calendar-day {
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-text-fill: #2d3748;
+}
+
+.plan-pending { -fx-font-size: 10px; -fx-text-fill: #5b5ef4; -fx-cursor: hand; }
+.plan-done    { -fx-font-size: 10px; -fx-text-fill: #38a169; -fx-strikethrough: true; }
+
+/* ── Upcoming List ───────────────────────────────────────────── */
+.upcoming-list { -fx-background-color: transparent; }
+
+.upcoming-row {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.05), 6, 0, 0, 2);
+}
+
+.upcoming-date     { -fx-font-weight: bold; -fx-text-fill: #5b5ef4; -fx-font-size: 13px; }
+.upcoming-course   { -fx-font-weight: bold; -fx-text-fill: #1a202c; -fx-font-size: 13px; }
+.upcoming-focus    { -fx-text-fill: #718096; -fx-font-size: 12px; }
+.upcoming-duration { -fx-text-fill: #a0aec0; -fx-font-size: 12px; }
+
+.ai-row {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 12;
+    -fx-padding: 14;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 8, 0, 0, 2);
+}
+
+/* ── Scroll Pane ─────────────────────────────────────────────── */
+.transparent-scroll {
+    -fx-background-color: transparent;
+    -fx-background: transparent;
+}
+
+.transparent-scroll > .viewport {
+    -fx-background-color: transparent;
+}
+
+/* ── ComboBox ────────────────────────────────────────────────── */
+.combo-box {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 4 8 4 8;
+}
+
+.combo-box:focused { -fx-border-color: #5b5ef4; }
+
+/* ── Separator ───────────────────────────────────────────────── */
+.separator .line { -fx-border-color: #e2e8f0; }
+
+/* ── Empty label ─────────────────────────────────────────────── */
+.empty-label { -fx-text-fill: #a0aec0; -fx-font-size: 13px; }
+
+/* ── Login Screen ────────────────────────────────────────────── */
+.login-root {
+    -fx-background-color: #f0f4ff;
+}
+
+.login-title {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+}
+
+.login-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #718096;
+}
+
+.login-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14;
+    -fx-padding: 20;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 12, 0, 0, 4);
+}
+
+.profile-list {
+    -fx-background-color: #f7f8fc;
+    -fx-background-radius: 8;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 8;
+}
+
+.profile-list .list-cell {
+    -fx-padding: 10 14 10 14;
+    -fx-font-size: 14px;
+    -fx-background-color: transparent;
+}
+
+.profile-list .list-cell:hover {
+    -fx-background-color: #ebf4ff;
+}
+
+.profile-list .list-cell:selected {
+    -fx-background-color: #5b5ef4;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* ── Search ──────────────────────────────────────────────────── */
+.search-field {
+    -fx-background-color: #f7f8fc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-radius: 20;
+    -fx-background-radius: 20;
+    -fx-padding: 8 16 8 16;
+    -fx-font-size: 13px;
+    -fx-pref-width: 320;
+}
+
+.search-field:focused {
+    -fx-border-color: #5b5ef4;
+    -fx-background-color: white;
+    -fx-effect: dropshadow(gaussian, rgba(91,94,244,0.15), 6, 0, 0, 0);
+}
+
+.search-dropdown {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 1 0;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 4);
+}
+
+.search-results-list {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+}
+
+.search-results-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 4 8 4 8;
+}
+
+.search-results-list .list-cell:hover {
+    -fx-background-color: #f7fafc;
+    -fx-background-radius: 6;
+}
+
+.search-result-title {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a202c;
+}
+
+.search-result-subtitle {
+    -fx-font-size: 11px;
+    -fx-text-fill: #718096;
+}

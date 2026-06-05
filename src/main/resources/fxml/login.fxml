@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="org.example.edumind_ai.ui.LoginController"
+           styleClass="login-root" minHeight="600" minWidth="500">
+
+    <VBox alignment="CENTER" spacing="24" maxWidth="460">
+        <padding><Insets top="40" right="40" bottom="40" left="40"/></padding>
+
+        <!-- Logo -->
+        <VBox alignment="CENTER" spacing="6">
+            <Label text="🎓" style="-fx-font-size:48px;"/>
+            <Label text="EduMind AI" styleClass="login-title"/>
+            <Label text="Votre tuteur personnel intelligent" styleClass="login-subtitle"/>
+        </VBox>
+
+        <!-- Profile list -->
+        <VBox styleClass="login-card" spacing="10">
+            <Label text="👤  Choisir un profil" styleClass="section-title"/>
+            <ListView fx:id="profileList" prefHeight="150" minHeight="100" styleClass="profile-list"/>
+            <Button text="✅  Se connecter" styleClass="btn-primary" maxWidth="Infinity"
+                    onAction="#loginSelected"/>
+        </VBox>
+
+        <!-- Divider -->
+        <Label text="─────────  ou créer un nouveau profil  ─────────"
+               style="-fx-text-fill:#a0aec0; -fx-font-size:11px;"/>
+
+        <!-- New profile -->
+        <VBox styleClass="login-card" spacing="10">
+            <Label text="➕  Nouveau profil" styleClass="section-title"/>
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <ComboBox fx:id="avatarCombo" prefWidth="120" prefHeight="36"/>
+                <TextField fx:id="nameField" promptText="Votre prénom..."
+                           prefHeight="36" HBox.hgrow="ALWAYS"/>
+            </HBox>
+            <Button text="Créer le profil" styleClass="btn-secondary" maxWidth="Infinity"
+                    onAction="#createProfile"/>
+            <Label fx:id="statusLabel" styleClass="status-label" text="" wrapText="true"/>
+        </VBox>
+
+    </VBox>
+</StackPane>

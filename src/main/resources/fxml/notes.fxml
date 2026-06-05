@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Priority?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.edumind_ai.ui.NotesController"
+            styleClass="panel">
+    <padding><Insets top="24" right="24" bottom="24" left="24"/></padding>
+
+    <!-- ── Left: course list ── -->
+    <left>
+        <VBox spacing="8" styleClass="left-pane">
+            <padding><Insets right="12"/></padding>
+            <Label text="Mes Cours" styleClass="section-title"/>
+            <ListView fx:id="courseList" styleClass="course-list"
+                      prefWidth="200" VBox.vgrow="ALWAYS"/>
+        </VBox>
+    </left>
+
+    <!-- ── Right: editor ── -->
+    <center>
+        <VBox spacing="12">
+            <padding><Insets left="8"/></padding>
+
+            <Label text="🗒️ Notes" styleClass="panel-title"/>
+
+            <TextArea fx:id="noteArea"
+                      promptText="Écrivez vos notes ici..."
+                      wrapText="true" prefRowCount="14"
+                      VBox.vgrow="ALWAYS"/>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button text="💾 Sauvegarder" styleClass="btn-primary" onAction="#saveNote"/>
+                <Button text="🤖 Aide IA"     styleClass="btn-ai"      onAction="#getAIHint"/>
+                <Label fx:id="statusLabel" styleClass="status-label"/>
+            </HBox>
+
+            <Label text="💡 Suggestions IA" styleClass="section-title"/>
+            <TextArea fx:id="aiHintArea"
+                      promptText="Les suggestions de l'IA apparaîtront ici..."
+                      editable="false" wrapText="true" prefRowCount="6"
+                      styleClass="ai-hint-area"/>
+        </VBox>
+    </center>
+
+</BorderPane>

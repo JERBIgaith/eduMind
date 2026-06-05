@@ -1,0 +1,480 @@
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	66/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	66/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	66/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	66/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
+
+
+Version:	3.50
+CmdLine:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe --l4j-debug
+JNI:		No
+WOW64:		Yes
+Working dir:	C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\.
+Requires JDK:	No
+Requires 64-Bit: No
+Java min ver:	1.017.000
+Java max ver:	
+Substitute:	JAVA_HOME = C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\
+Substitute:	PATH = C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+JRE paths:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\;C:\Python314\Scripts\;C:\Python314\;C:\oraclexe\app\oracle\product\10.2.0\server\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\ProgramData\chocolatey\bin;C:\Users\GAYTH\Desktop\xammp\php;C:\Program Files\cursor\resources\app\bin;C:\Program Files\Git\cmd;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\nodejs\;C:\php;C:\ProgramData\ComposerSetup\bin;C:\Program Files\apache-maven-3.9.15\bin;C:\Users\GAYTH\AppData\Local\Microsoft\WindowsApps;C:\Users\GAYTH\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\GAYTH\AppData\Roaming\npm;C:\Users\GAYTH\AppData\Roaming\Composer\vendor\bin;C:\Users\GAYTH\AppData\Local\Programs\Kiro\bin;C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\\bin
+Check launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe (OK)
+Version string: 1.017.000_016 / 64-Bit (OK)
+Launcher:	C:\Program Files\Eclipse Adoptium\jdk-17.0.16.8-hotspot\bin\javaw.exe
+Launcher args:	-Dprism.order=sw -jar "C:\Users\GAYTH\Desktop\JAVA AVANCE\EduMind_AI\EduMindAI.exe"
+Args length:	83/32768 chars
+Exit code:	0
